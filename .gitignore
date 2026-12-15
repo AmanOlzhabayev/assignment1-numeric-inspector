@@ -1,0 +1,9 @@
+*.exe
+*.o
+*.obj
+*.out
+*.lst
+*.log
+*.tmp
+*.bak
+build/
