@@ -45,7 +45,7 @@ global main
 main:
    push rbp
     mov rbp, rsp; 
-
+    push rbx
     ; PART B - TASK 1
     ; Load values from memory into registers
 
@@ -121,6 +121,8 @@ main:
 
 
     ; End of program
+    xor eax, eax
+    pop rbx
     mov rsp, rbp
-pop rbp
-ret
+    pop rbp
+    ret
